@@ -1,9 +1,4 @@
 {
-  "alerts": {
-    "NEARUSDT": {
-      "at": 1792508260,
-      "level": 1
-    }
-  },
+  "alerts": {},
   "keepalive": "2026-10"
 }
