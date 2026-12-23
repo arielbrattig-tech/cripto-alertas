@@ -1,9 +1,4 @@
 {
-  "alerts": {
-    "ONDOUSDT": {
-      "at": 1797978395,
-      "level": 1
-    }
-  },
+  "alerts": {},
   "keepalive": "2026-12"
 }
